@@ -1,0 +1,22 @@
+linux Commands Notes 
+pwd : show the current working directory
+ls : list files and directions in the current directory 
+cd : change directory 
+cd .. : go back to the previous directory 
+mkdir : create new directory
+touch : create new empty file
+cp : copy a file
+mv : move or rename a file
+rm : delete a file
+cat : display the content of file
+less : view a file page by page 
+head : show the first lines of file 
+tail : show the last lines of file 
+echo : print text 
+> : write text to file (overwrite old content)
+>> : append text to file 
+find : search for a file or directory by name  
+grep : search for a word inside a file
+history :show previously executed commands 
+nano : edit a file in the terminal
+
