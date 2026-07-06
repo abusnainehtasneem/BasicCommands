@@ -1,0 +1,14 @@
+git init : Initialize a new Git repository
+git clone <repository-url>: Copy an existing repository
+git status: Show the current status of files
+git add <file>:	Stage a specific file
+git add .:Stage all changed files
+git commit -m "Your message":Commit staged changes
+git log: View commit history
+git branch: List branches
+git branch <branch-name>: Create a new branch
+git switch <branch-name>: Modern way to switch branches
+git merge <branch-name>: Merge a branch into the current branch
+git pull: Fetch and merge changes from the remote repository
+git push: Push commits to the remote repository
+
