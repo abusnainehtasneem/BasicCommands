@@ -1,0 +1,73 @@
+You
+ │
+ ▼
+Browser
+ │
+ ▼
+DNS Lookup
+ │
+ ▼
+Internet
+ │
+ ▼
+Web Server
+ │
+ ▼
+Application
+ │
+ ▼
+Database
+ │
+ ▼
+Application
+ │
+ ▼
+HTTP Response
+ │
+ ▼
+Browser
+ │
+ ▼
+Web Page Displayed
+
+1.User enters a URL
+The user types the website address in the browser.
+
+2.Browser checks the cache
+The browser checks whether the page or files already exist in temporary storage (cache).
+
+3.DNS Lookup
+It converts the domain name into an IP address.
+
+4.TCP Connection
+The browser establishes a connection with the server using the TCP protocol.
+
+5.TLS Handshake (HTTPS only)
+If the website uses HTTPS, a secure encrypted connection is created.
+
+6.HTTP Request
+The browser sends an HTTP request to the server (such as GET or POST).
+
+7.Request travels through the Internet
+The request passes through routers until it reaches the server.
+
+8.Web Server receives the request
+The web server receives the request and decides how to handle it.
+
+9.Backend Application processes the request
+The application processes the request and executes business logic.
+
+10.Database access (if needed)
+If the request needs data, the application communicates with the database.
+
+11.HTTP Response
+The server generates a response and sends it back to the browser.
+
+12.Browser receives the response
+The browser reads the status code, headers, and body.
+
+13.Browser loads additional resources
+It loads CSS files, JavaScript files, images, and fonts if required.
+
+14.Browser renders the page
+The browser builds and displays the page to the user
