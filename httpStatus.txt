@@ -1,0 +1,47 @@
+http status :code contain from 3-digits number that a web server returns to tell the client (browser or application) whether a request succeeded or what happened.
+
+
+
+1xx – Informational 
+
+
+100 ( Continue): Continue sending the request.
+101 ( Switching Protocols): Server is switching protocols. 
+103 ( Early Hints) : Used with the Link header to allow the browser to start preloading resources while the server prepares a response
+
+
+2xx – Success 
+
+
+200( OK): Request succeeded.
+201( Created):	A new resource was created.
+202( Accepted):	Request accepted for processing.
+204( No Content): Success, but no response body.
+
+3xx – Redirection
+
+
+
+301( Moved Permanently): Resource has a new permanent URL.
+302( Found): Temporary redirect.
+304( Not Modified): Browser can use its cached version.
+307( Temporary Redirect): Temporary redirect; preserve HTTP method.
+308( Permanent Redirect):  Permanent redirect; preserve HTTP method.
+
+4xx – Client Errors 
+
+
+The problem is with the request sent by the client.
+
+
+400( Bad Request): Invalid request syntax.
+401( Unauthorized): Authentication required.
+403( Forbidden): Authenticated but not allowed.
+404( Not Found): Resource doesn't exist.
+405( Method Not Allowed): HTTP method isn't allowed.
+408( Request Timeout): Request took too long.
+409( Conflict):	Conflict with the current state 
+410( Gone): Resource was permanently removed.
+415( Unsupported Media Type): Unsupported request content type.
+422( Unprocessable Content): Request format is valid, but the data cannot be processed (common in APIs).
+429( Too Many Requests): Rate limit exceeded.
