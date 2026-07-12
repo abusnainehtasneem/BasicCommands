@@ -1,0 +1,95 @@
+
+
+Database: A collection of organized data stored and managed electronically.
+
+Table: A structure that stores data in rows and columns.
+
+Row: A single record in a table.
+
+Column: A field that defines the type of data stored.
+
+
+CREATE DATABASE: Create a new database.
+
+CREATE TABLE: Create a new table.
+
+DROP DATABASE: Delete a database.
+
+DROP TABLE: Delete a table.
+
+
+INSERT INTO: Add new records to a table.
+
+SELECT: Retrieve data from a database.
+
+UPDATE: Modify existing records.
+
+DELETE: Remove records from a table.
+
+
+WHERE: Filter records based on a condition.
+
+ORDER BY: Sort query results.
+
+GROUP BY: Group rows with the same values.
+
+HAVING: Filter grouped data.
+
+
+PRIMARY KEY: Uniquely identifies each record in a table.
+
+FOREIGN KEY: Creates a relationship between tables.
+
+UNIQUE: Ensures all values are different.
+
+NOT NULL: Prevents empty values.
+
+
+JOIN: Combine data from multiple tables.
+
+INNER JOIN: Returns matching records from both tables.
+
+LEFT JOIN: Returns all records from the left table and matching records from the right table.
+
+RIGHT JOIN: Returns all records from the right table and matching records from the left table.
+
+
+COUNT(): Count the number of rows.
+
+SUM(): Calculate the total value.
+
+AVG(): Calculate the average value.
+
+MAX(): Find the highest value.
+
+MIN(): Find the lowest value.
+
+
+Database Relationships:
+
+One-to-One: One record is related to one record.
+
+One-to-Many: One record is related to multiple records.
+
+Many-to-Many: Multiple records are related to multiple records.
+
+
+CRUD Operations:
+
+Create: Insert new data.
+
+Read: Select existing data.
+
+Update: Modify data.
+
+Delete: Remove data.
+
+
+Normalization: Organize database tables to reduce data duplication.
+
+
+PHP and SQL Connection:
+
+PDO: A secure way to connect PHP with databases.
+
+MySQLi: PHP extension used to communicate with MySQL databases.
