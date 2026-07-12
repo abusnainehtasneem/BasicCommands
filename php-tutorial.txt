@@ -1,0 +1,71 @@
+
+
+echo: Display output on the screen
+
+$variable: Create a variable in PHP
+
+define(): Create a constant value
+
+strlen(): Get the length of a string
+
+str_replace(): Replace text inside a string
+
+count(): Count the number of elements in an array
+
+array_push(): Add elements to the end of an array
+
+isset(): Check if a variable exists and is not NULL
+
+empty(): Check if a variable is empty
+
+if / else: Execute code based on conditions
+
+switch: Handle multiple conditions
+
+for loop: Repeat code a specific number of times
+
+while loop: Repeat code while a condition is true
+
+foreach: Loop through arrays and objects
+
+function: Create a reusable block of code
+
+return: Return a value from a function
+
+include: Include and execute another PHP file
+
+require: Include a file and stop execution if it fails
+
+$_GET: Collect data sent through URL parameters
+
+$_POST: Collect data sent through form submission
+
+$_SESSION: Store user data on the server
+
+$_COOKIE: Store data in the user's browser
+
+class: Create a blueprint for objects
+
+object: Instance of a class
+
+$this: Access properties and methods inside a class
+
+__construct(): Constructor method that runs when an object is created
+
+extends: Inherit properties and methods from another class
+
+public: Allow access from anywhere
+
+private: Allow access only inside the same class
+
+protected: Allow access inside the class and child classes
+
+abstract class: Create a class that cannot be instantiated directly
+
+interface: Define a contract that classes must implement
+
+try/catch: Handle exceptions and errors
+
+PDO: PHP extension used to connect with databases
+
+mysqli: PHP extension used to work with MySQL databases
